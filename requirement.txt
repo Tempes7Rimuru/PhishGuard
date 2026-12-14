@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn
+pydantic
+joblib
+pandas
+scikit-learn
+dnspython
+requests
+tldextract
+streamlit

@@ -1,0 +1,39 @@
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+
+# React dependencies and build files
+node_modules/
+dist/
+
+# Large training dataset
+data/PhiUSIIL_Phishing_URL_Dataset.csv
+
+# Temporary files
+tmp*
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# React dependencies and build files
+node_modules/
+frontend-react/node_modules/
+dist/
+frontend-react/dist/
