@@ -173,11 +173,10 @@ PhishGuard/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PhishGuard.git
+git clone https://github.com/Tempes7Rimuru/PhishGuard.git
 cd PhishGuard
 ```
 
-Replace `YOUR_USERNAME` with your GitHub username.
 
 ### 2. Set Up the Python Environment
 
